@@ -43,7 +43,7 @@ google.com, pub-9419829768956553, DIRECT, f08c47fec0942fa0
 
 #pangle start
 OwnerDomain=xyz-yxq.github.io
-pangleglobal.com,5035506,DIRECT
+pangleglobal.com,5029947,DIRECT
 
 #opera
 opera.com,pub13738037153024,RESELLER,55a0c5fd61378de3
